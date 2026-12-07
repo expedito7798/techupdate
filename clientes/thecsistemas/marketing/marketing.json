@@ -1,17 +1,17 @@
 {
   "cliente": "thecsistemas",
-  "atualizadoEm": "2026-12-04T22:50:40",
-  "intervaloSegundos": 20,
+  "atualizadoEm": "2026-12-07T20:00:41",
+  "intervaloSegundos": 15,
   "campanhas": [
     {
-      "id": "3617e8c6ed9e435483ac6a4b1257beaa",
+      "id": "1bea0854382f41b4b7e11ca9c46e7266",
       "ativo": true,
-      "titulo": "Tef",
+      "titulo": "tef",
       "mensagem": "",
-      "imagemUrl": "https://raw.githubusercontent.com/expedito7798/techupdate/main/clientes/thecsistemas/marketing/imagens/3617e8c6ed9e435483ac6a4b1257beaa.png",
+      "imagemUrl": "https://raw.githubusercontent.com/expedito7798/techupdate/main/clientes/thecsistemas/marketing/imagens/1bea0854382f41b4b7e11ca9c46e7266.png",
       "link": "",
-      "inicio": "2026-12-04",
-      "fim": "2027-02-03"
+      "inicio": "2026-12-07",
+      "fim": "2027-01-06"
     }
   ]
 }
