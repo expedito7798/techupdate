@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.15",
-  "data": "2026-12-05",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.15/Tech_thecsistemas_2026_10_17_15.zip",
-  "sha256": "d57535ebc16c4a19f231d3a11aefd39f1a629afd0e8ded4e8d7aae4bdaa33e2f",
+  "versao": "2026.10.17.17",
+  "data": "2026-12-08",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.17/Tech_thecsistemas_2026_10_17_17.zip",
+  "sha256": "814bc04ab4f75e6b86a2734bec1f7e8f699395a6b41020c3783dd8c7c0b56d86",
   "obrigatoria": true,
   "mensagem": ""
 }
