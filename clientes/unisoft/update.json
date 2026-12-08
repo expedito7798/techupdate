@@ -1,10 +1,10 @@
 {
   "cliente": "unisoft",
   "sistema": "Tech Sistemas unisoft",
-  "versao": "2026.1.6.1059",
-  "data": "2026-10-15",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/unisoft-v2026.1.6.1059/Tech_unisoft_2026_1_6_1059.zip",
-  "sha256": "3733e345da50794fc424f3b20ca91a39d914bee70be4f2b33b32df85064813bc",
+  "versao": "2026.1.6.1060",
+  "data": "2026-12-08",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/unisoft-v2026.1.6.1060/Tech_unisoft_2026_1_6_1060.zip",
+  "sha256": "3251ee16a3ddc84e2ababbd25f4acd240e274eb0a6eac9b049679b032971801e",
   "obrigatoria": true,
   "mensagem": ""
 }
