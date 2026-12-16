@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.19",
-  "data": "2026-12-09",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.19/Tech_thecsistemas_2026_10_17_19.zip",
-  "sha256": "9cbc00eed767a436255561fd0927721e68c4f946c660c9bc2390b43cfaa6b025",
+  "versao": "2026.10.17.20",
+  "data": "2026-12-16",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.20/Atualizacao-2026.10.17.20.zip",
+  "sha256": "41e3c62f6213c4a2fb51e9999e1fca5256ec6244855ddb89b6f9bcf934889ccb",
   "obrigatoria": true,
-  "mensagem": ""
+  "mensagem": "Corre\u00E7\u00E3o autom\u00E1tica da estrutura de mercadorias em clientes j\u00E1 instalados (Combo, pre\u00E7os e ANP), preservando os dados existentes."
 }
