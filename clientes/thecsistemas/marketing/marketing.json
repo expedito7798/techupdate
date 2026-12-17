@@ -1,6 +1,6 @@
 {
   "cliente": "thecsistemas",
-  "atualizadoEm": "2026-12-07T20:00:41",
+  "atualizadoEm": "2026-12-17T19:05:45",
   "intervaloSegundos": 15,
   "campanhas": [
     {
@@ -12,6 +12,16 @@
       "link": "",
       "inicio": "2026-12-07",
       "fim": "2027-01-06"
+    },
+    {
+      "id": "a43c4f36cdc747cc9855c55a7e91b344",
+      "ativo": true,
+      "titulo": "natal",
+      "mensagem": "",
+      "imagemUrl": "https://raw.githubusercontent.com/expedito7798/techupdate/main/clientes/thecsistemas/marketing/imagens/a43c4f36cdc747cc9855c55a7e91b344.png",
+      "link": "",
+      "inicio": "2026-12-17",
+      "fim": "2027-01-05"
     }
   ]
 }
