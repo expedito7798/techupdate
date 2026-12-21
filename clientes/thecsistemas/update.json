@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.23",
-  "data": "2026-12-20",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.23/Atualizacao-2026.10.17.23.zip",
-  "sha256": "c039e807d1197fb0d810f314dde83f2091a1cf56874b61c23a8ce144f79dc0d3",
+  "versao": "2026.10.17.24",
+  "data": "2026-12-21",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.24/Atualizacao-2026.10.17.24.zip",
+  "sha256": "2697e0fc24eb1106127228f31fba76e80cfcea80547c818364ff656fd50ddef3",
   "obrigatoria": true,
-  "mensagem": "Corrige a ativa\u00E7\u00E3o de licen\u00E7as com adicionais de terminais ERP/TEF, mantendo a valida\u00E7\u00E3o da assinatura e a compatibilidade das licen\u00E7as antigas."
+  "mensagem": "Corrige a data de validade do certificado que n\u00E3o reaparecia ao abrir o cadastro da empresa. Mant\u00E9m as corre\u00E7\u00F5es anteriores de licen\u00E7as e produtos."
 }
