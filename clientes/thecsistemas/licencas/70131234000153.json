@@ -1,0 +1,118 @@
+{
+  "Versao": 2,
+  "CNPJ": "70131234000153",
+  "DataGeracao": "20/12/2026",
+  "ValidoPor": "010",
+  "ValidoAte": "30/12/2026",
+  "QuantidadeTerminais": "002",
+  "TerminaisTef": 0,
+  "PrecoTerminalErp": 19.9,
+  "PrecoTerminalTef": 60,
+  "Chave": "AMTMY7gGwSy6B\u002BhZKiWHyRTkewytnCeHGmKEPZYpg8AE/XWwcmITpA==",
+  "Plano": "Plano B\u00E1sico",
+  "ValorMensal": 119.9,
+  "Modulos": [
+    {
+      "Codigo": "CADASTROS",
+      "Nome": "Cadastros",
+      "ValorMensal": 100
+    },
+    {
+      "Codigo": "VENDAS_CAIXA",
+      "Nome": "Vendas, PDV e caixa",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "ESTOQUE",
+      "Nome": "Estoque",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "FISCAL",
+      "Nome": "Fiscal e notas fiscais",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "RELATORIOS_BASICOS",
+      "Nome": "Relat\u00F3rios b\u00E1sicos",
+      "ValorMensal": 0
+    }
+  ],
+  "OfertasModulos": [
+    {
+      "Codigo": "CADASTROS",
+      "Nome": "Cadastros",
+      "ValorMensal": 100
+    },
+    {
+      "Codigo": "VENDAS_CAIXA",
+      "Nome": "Vendas, PDV e caixa",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "ESTOQUE",
+      "Nome": "Estoque",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "FINANCEIRO",
+      "Nome": "Financeiro",
+      "ValorMensal": 20
+    },
+    {
+      "Codigo": "FISCAL",
+      "Nome": "Fiscal e notas fiscais",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "RELATORIOS_BASICOS",
+      "Nome": "Relat\u00F3rios b\u00E1sicos",
+      "ValorMensal": 0
+    },
+    {
+      "Codigo": "RELATORIOS",
+      "Nome": "Relat\u00F3rios avan\u00E7ados",
+      "ValorMensal": 14.9
+    },
+    {
+      "Codigo": "ORDEM_SERVICO",
+      "Nome": "Ordem de Servi\u00E7o (Oficina Mec\u00E2nica)",
+      "ValorMensal": 59.9
+    },
+    {
+      "Codigo": "SUPERMERCADO",
+      "Nome": "Supermercado (PDV no estilo Supermercado)",
+      "ValorMensal": 49.9
+    },
+    {
+      "Codigo": "PIZZARIA",
+      "Nome": "Pizzaria",
+      "ValorMensal": 49.9
+    },
+    {
+      "Codigo": "MARKETPLACE",
+      "Nome": "Marketplaces",
+      "ValorMensal": 39.9
+    },
+    {
+      "Codigo": "VITRINE_DIGITAL",
+      "Nome": "Vitrine Digital (cat\u00E1logo e card\u00E1pio)",
+      "ValorMensal": 79.9
+    },
+    {
+      "Codigo": "INTEGRACOES",
+      "Nome": "Integra\u00E7\u00F5es, TEF e Pix",
+      "ValorMensal": 120
+    },
+    {
+      "Codigo": "SNGPC",
+      "Nome": "Farm\u00E1cia e SNGPC",
+      "ValorMensal": 69.9
+    },
+    {
+      "Codigo": "NFSE_NACIONAL",
+      "Nome": "NFS-e Nacional",
+      "ValorMensal": 0
+    }
+  ]
+}
