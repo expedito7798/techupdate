@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.22",
+  "versao": "2026.10.17.23",
   "data": "2026-12-20",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.22/Atualizacao-2026.10.17.22.zip",
-  "sha256": "35c7954b06f5aac29874b367f0fcf04eca84757b0a3e0ea73478f2262e818c34",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.23/Atualizacao-2026.10.17.23.zip",
+  "sha256": "c039e807d1197fb0d810f314dde83f2091a1cf56874b61c23a8ce144f79dc0d3",
   "obrigatoria": true,
-  "mensagem": "Corrige o erro de coluna Tipo na busca de produtos. Ajuste autom\u00E1tico ao abrir o ERP, preservando os dados e promo\u00E7\u00F5es."
+  "mensagem": "Corrige a ativa\u00E7\u00E3o de licen\u00E7as com adicionais de terminais ERP/TEF, mantendo a valida\u00E7\u00E3o da assinatura e a compatibilidade das licen\u00E7as antigas."
 }
