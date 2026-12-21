@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.24",
+  "versao": "2026.10.17.25",
   "data": "2026-12-21",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.24/Atualizacao-2026.10.17.24.zip",
-  "sha256": "2697e0fc24eb1106127228f31fba76e80cfcea80547c818364ff656fd50ddef3",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.25/Atualizacao-2026.10.17.25.zip",
+  "sha256": "df071263dfc8dfeee4692d9b369165252d8eb7fd3f305c6fe459bf57f57b3a61",
   "obrigatoria": true,
-  "mensagem": "Corrige a data de validade do certificado que n\u00E3o reaparecia ao abrir o cadastro da empresa. Mant\u00E9m as corre\u00E7\u00F5es anteriores de licen\u00E7as e produtos."
+  "mensagem": "Atualiza automaticamente a estrutura do banco e adiciona a escolha de c\u00F3digo interno em barras e n\u00FAmero nas etiquetas. Mant\u00E9m as corre\u00E7\u00F5es anteriores de produtos, licen\u00E7as e certificado."
 }
