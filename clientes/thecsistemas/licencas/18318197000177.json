@@ -4,55 +4,28 @@
   "DataGeracao": "20/12/2026",
   "ValidoPor": "100",
   "ValidoAte": "30/03/2027",
-  "QuantidadeTerminais": "002",
-  "TerminaisTef": 0,
+  "QuantidadeTerminais": "003",
+  "TerminaisTef": 1,
   "PrecoTerminalErp": 19.9,
   "PrecoTerminalTef": 60,
-  "Chave": "AMTMY7gGwSydv0CM58Rg4VhsppsHghiWMM8N9wiZVbhdPArd4tZEPw==",
-  "Plano": "Plano B\u00E1sico",
-  "ValorMensal": 119.9,
+  "Chave": "AMTMY7gGwSydv0CM58Rg4VhsppsHghiWMM8N9wiZVbhuH833JXg6zw==",
+  "Plano": "Plano Premium",
+  "ValorMensal": 573.9,
   "Modulos": [
     {
       "Codigo": "CADASTROS",
       "Nome": "Cadastros",
-      "ValorMensal": 100
+      "ValorMensal": 19.9
     },
     {
       "Codigo": "VENDAS_CAIXA",
       "Nome": "Vendas, PDV e caixa",
-      "ValorMensal": 0
+      "ValorMensal": 39.9
     },
     {
       "Codigo": "ESTOQUE",
       "Nome": "Estoque",
-      "ValorMensal": 0
-    },
-    {
-      "Codigo": "FISCAL",
-      "Nome": "Fiscal e notas fiscais",
-      "ValorMensal": 0
-    },
-    {
-      "Codigo": "RELATORIOS_BASICOS",
-      "Nome": "Relat\u00F3rios b\u00E1sicos",
-      "ValorMensal": 0
-    }
-  ],
-  "OfertasModulos": [
-    {
-      "Codigo": "CADASTROS",
-      "Nome": "Cadastros",
-      "ValorMensal": 100
-    },
-    {
-      "Codigo": "VENDAS_CAIXA",
-      "Nome": "Vendas, PDV e caixa",
-      "ValorMensal": 0
-    },
-    {
-      "Codigo": "ESTOQUE",
-      "Nome": "Estoque",
-      "ValorMensal": 0
+      "ValorMensal": 29.9
     },
     {
       "Codigo": "FINANCEIRO",
@@ -62,7 +35,74 @@
     {
       "Codigo": "FISCAL",
       "Nome": "Fiscal e notas fiscais",
+      "ValorMensal": 59.9
+    },
+    {
+      "Codigo": "RELATORIOS_BASICOS",
+      "Nome": "Relat\u00F3rios b\u00E1sicos",
       "ValorMensal": 0
+    },
+    {
+      "Codigo": "RELATORIOS",
+      "Nome": "Relat\u00F3rios avan\u00E7ados",
+      "ValorMensal": 14.9
+    },
+    {
+      "Codigo": "ORDEM_SERVICO",
+      "Nome": "Ordem de Servi\u00E7o (Oficina Mec\u00E2nica)",
+      "ValorMensal": 59.9
+    },
+    {
+      "Codigo": "SUPERMERCADO",
+      "Nome": "Supermercado (PDV no estilo Supermercado)",
+      "ValorMensal": 49.9
+    },
+    {
+      "Codigo": "MARKETPLACE",
+      "Nome": "Marketplaces",
+      "ValorMensal": 39.9
+    },
+    {
+      "Codigo": "VITRINE_DIGITAL",
+      "Nome": "Vitrine Digital (cat\u00E1logo e card\u00E1pio)",
+      "ValorMensal": 79.9
+    },
+    {
+      "Codigo": "INTEGRACOES",
+      "Nome": "Integra\u00E7\u00F5es, TEF e Pix",
+      "ValorMensal": 120
+    },
+    {
+      "Codigo": "NFSE_NACIONAL",
+      "Nome": "NFS-e Nacional",
+      "ValorMensal": 0
+    }
+  ],
+  "OfertasModulos": [
+    {
+      "Codigo": "CADASTROS",
+      "Nome": "Cadastros",
+      "ValorMensal": 19.9
+    },
+    {
+      "Codigo": "VENDAS_CAIXA",
+      "Nome": "Vendas, PDV e caixa",
+      "ValorMensal": 39.9
+    },
+    {
+      "Codigo": "ESTOQUE",
+      "Nome": "Estoque",
+      "ValorMensal": 29.9
+    },
+    {
+      "Codigo": "FINANCEIRO",
+      "Nome": "Financeiro",
+      "ValorMensal": 20
+    },
+    {
+      "Codigo": "FISCAL",
+      "Nome": "Fiscal e notas fiscais",
+      "ValorMensal": 59.9
     },
     {
       "Codigo": "RELATORIOS_BASICOS",
