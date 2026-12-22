@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.26",
+  "versao": "2026.10.17.27",
   "data": "2026-12-22",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.26/Atualizacao-2026.10.17.26.zip",
-  "sha256": "4e02e143cedba04b1bb8551286f2cdd4c0b5bff1d86daa7c814ebcfe2ee8020b",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.27/Atualizacao-2026.10.17.27.zip",
+  "sha256": "6e58fe8d242446c0c8a6f926eab95ff4a9e43b0fb94053dd5308f50fb55e8784",
   "obrigatoria": true,
-  "mensagem": "Corrige a atualiza\u00E7\u00E3o repetida dos terminais e inclui melhorias fiscais, impress\u00E3o de cupons, Vitrine e sincroniza\u00E7\u00E3o de licen\u00E7as."
+  "mensagem": "Ajusta pre\u00E7os dos itens, impress\u00E3o dos comprovantes, op\u00E7\u00F5es de pagamento e tentativas de autoriza\u00E7\u00E3o fiscal na venda."
 }
