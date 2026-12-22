@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.25",
-  "data": "2026-12-21",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.25/Atualizacao-2026.10.17.25.zip",
-  "sha256": "df071263dfc8dfeee4692d9b369165252d8eb7fd3f305c6fe459bf57f57b3a61",
+  "versao": "2026.10.17.26",
+  "data": "2026-12-22",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.26/Atualizacao-2026.10.17.26.zip",
+  "sha256": "4e02e143cedba04b1bb8551286f2cdd4c0b5bff1d86daa7c814ebcfe2ee8020b",
   "obrigatoria": true,
-  "mensagem": "Atualiza automaticamente a estrutura do banco e adiciona a escolha de c\u00F3digo interno em barras e n\u00FAmero nas etiquetas. Mant\u00E9m as corre\u00E7\u00F5es anteriores de produtos, licen\u00E7as e certificado."
+  "mensagem": "Corrige a atualiza\u00E7\u00E3o repetida dos terminais e inclui melhorias fiscais, impress\u00E3o de cupons, Vitrine e sincroniza\u00E7\u00E3o de licen\u00E7as."
 }
