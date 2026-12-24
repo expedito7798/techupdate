@@ -1,10 +1,10 @@
 {
   "cliente": "thecsistemas",
   "sistema": "Tech Sistemas thecsistemas",
-  "versao": "2026.10.17.28",
-  "data": "2026-12-22",
-  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.28/Atualizacao-2026.10.17.28.zip",
-  "sha256": "16829bf8cc19caf1e2398ab6224c260e8a3dec189f39ee31f0cc7774b8e6e2a1",
+  "versao": "2026.10.17.29",
+  "data": "2026-12-23",
+  "url": "https://github.com/expedito7798/techupdate/releases/download/thecsistemas-v2026.10.17.29/Atualizacao-2026.10.17.29.zip",
+  "sha256": "13dcb358debf1cf96a6324c9754977cc1c54336d2022e2a97b6049836b7c5116",
   "obrigatoria": true,
-  "mensagem": "Corrige o tamanho dos comprovantes e remove espa\u00E7os nas pontas dos textos ao salvar mercadorias e clientes."
+  "mensagem": "Corrige o vendedor inicial da venda, inclui autoriza\u00E7\u00F5es para editar itens de outros vendedores e migra o or\u00E7amento A4 e PDF para relat\u00F3rio nativo."
 }
